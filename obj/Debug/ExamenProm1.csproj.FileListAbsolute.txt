@@ -1,0 +1,7 @@
+C:\Examen Progra\ExamenProm1\bin\Debug\ExamenProm1.exe.config
+C:\Examen Progra\ExamenProm1\bin\Debug\ExamenProm1.exe
+C:\Examen Progra\ExamenProm1\bin\Debug\ExamenProm1.pdb
+C:\Examen Progra\ExamenProm1\obj\Debug\ExamenProm1.csproj.AssemblyReference.cache
+C:\Examen Progra\ExamenProm1\obj\Debug\ExamenProm1.csproj.CoreCompileInputs.cache
+C:\Examen Progra\ExamenProm1\obj\Debug\ExamenProm1.exe
+C:\Examen Progra\ExamenProm1\obj\Debug\ExamenProm1.pdb
